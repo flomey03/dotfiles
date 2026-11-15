@@ -14,6 +14,8 @@
 	useHttpPath = true
 [alias]
 	plog = log --pretty=format:'%C(cyan)%h%C(auto)%d %s %C(brightblue)%cd %C(blue)<%an>' --date=short
+	dv = "!f() { nvim -c \"DiffviewOpen $*\"; }; f"
+	dvh = "!f() { nvim -c \"DiffviewFileHistory $*\"; }; f"
 [init]
 	defaultBranch = main
 [push]
