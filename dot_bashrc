@@ -1,0 +1,5 @@
+[[ -r /usr/share/omarchy/default/bash/env-bootstrap ]] && source /usr/share/omarchy/default/bash/env-bootstrap
+[[ $- != *i* ]] && return
+source "$OMARCHY_PATH/default/bash/rc"
+[ -f ~/.config/shell/common.sh ] && . ~/.config/shell/common.sh
+eval "$(zoxide init bash)"
