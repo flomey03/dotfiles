@@ -3,6 +3,5 @@ ZSH_THEME="juanghurtado"
 DISABLE_UNTRACKED_FILES_DIRTY="true"
 plugins=(git)
 source $ZSH/oh-my-zsh.sh
-setopt HIST_IGNORE_ALL_DUPS
 [ -f ~/.config/shell/common.sh ] && . ~/.config/shell/common.sh
 eval "$(zoxide init zsh)"
